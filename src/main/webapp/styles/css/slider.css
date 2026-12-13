@@ -27,7 +27,7 @@
 
 .interno-estreno1 {
     box-sizing: border-box;
-    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../imagenes/fondo_estreno1.jpg);
+    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../../assets/images/fondo_estreno1.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -36,7 +36,7 @@
 
 .interno-estreno2 {
     box-sizing: border-box;
-    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../imagenes/fondo_estreno2.jpg);
+    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../../assets/images/fondo_estreno2.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -44,7 +44,7 @@
 
 .interno-estreno3 {
     box-sizing: border-box;
-    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../imagenes/fondo_estreno3.jpg);
+    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../../assets/images/fondo_estreno3.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -52,7 +52,7 @@
 
 .interno-estreno4 {
     box-sizing: border-box;
-    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../imagenes/fondo_estreno4.jpg);
+    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../../assets/images/fondo_estreno4.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -60,7 +60,7 @@
 
 .interno-estreno5 {
     box-sizing: border-box;
-    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../imagenes/fondo_estreno5.jpg);
+    background: linear-gradient(to right top, #c5c3c3a7, #6f6e6ea7), url(../../assets/images/fondo_estreno5.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;

@@ -4,14 +4,14 @@
     const btnSiguiente = document.getElementById('btnSiguiente');
     const contenedorSearch = document.getElementById('contenedor_search');
 
-    btnSiguiente.addEventListener('click', () => {
+    btnSiguiente?.addEventListener('click', () => {
         if(pagina < 1000){
             pagina += 1;
             cargarPeliculas();
         }
     });
 
-    btnAnterior.addEventListener('click', () => {
+    btnAnterior?.addEventListener('click', () => {
         if(pagina > 1){
             pagina -= 1;
             cargarPeliculas();
@@ -21,6 +21,7 @@
     const imageBaseUrl = 'https://image.tmdb.org/t/p/w500';
 
     const cargarPeliculas = async() => {
+        if (!contenedorSearch) return; // esta página no muestra resultados de búsqueda
         try {
             const valorDeBusqueda = localStorage.getItem('valorDeBusqueda');
             if (!valorDeBusqueda) return;// comprueba si el valor de búsqueda obtenido del almacenamiento local (localStorage) es null, undefined, una cadena vacía ('') o false.no hay ningún valor de búsqueda almacenado, por lo que no tiene sentido continuar con el proceso de búsqueda. En ese caso, el script sale temprano de la función utilizando return, evitando así que se realice la solicitud a la API y se carguen los resultados de búsqueda en la página.

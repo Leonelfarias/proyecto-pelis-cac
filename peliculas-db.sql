@@ -1,4 +1,4 @@
-create database if not exists peliculas_DB;
+create database if not exists peliculas_db;
 use peliculas_db;
 
 CREATE TABLE movies (
@@ -16,7 +16,7 @@ INSERT INTO movies (nombre, descripcion, genero, calificacion, anio, estrellas, 
 ('Titanic', 'Un romance épico en el trágico viaje inaugural del RMS Titanic.', 'romance', 13, 1997, 4, 'James Cameron'),
 ('El Padrino', 'La historia de la familia Corleone y su imperio criminal.', 'drama', 13, 1972, 5, 'Francis Ford Coppola'),
 ('El Señor de los Anillos: La Comunidad del Anillo', 'Un hobbit es encargado de destruir un anillo poderoso.', 'fantasia', 13, 2001, 5, 'Peter Jackson'),
-('Forrest Gump', 'La vida de un hombre con un coeficiente intelectual bajo, pero con una vida extraordinaria.', 'drama', '13, 1994, 5, 'Robert Zemeckis'),
+('Forrest Gump', 'La vida de un hombre con un coeficiente intelectual bajo, pero con una vida extraordinaria.', 'drama', 13, 1994, 5, 'Robert Zemeckis'),
 ('La Lista de Schindler', 'Un hombre salva a más de mil judíos durante el Holocausto.', 'drama', 13, 1993, 5, 'Steven Spielberg'),
 ('Matrix', 'Un programador descubre que el mundo en el que vive es una simulación.', 'ciencia ficcion', 13, 1999, 4, 'Lana Wachowskis'),
 ('El Rey León', 'Un joven león busca reclamar su lugar como rey después de la muerte de su padre.', 'animacion', 13, 1994, 4, 'Roger Allers, Rob Minkoff'),

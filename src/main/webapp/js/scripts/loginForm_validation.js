@@ -6,7 +6,7 @@ var contrasenaHarcodeada = "123456";
 
 
 
-document.getElementById("formulario").addEventListener("submit", (event) => {
+document.getElementById("formulario")?.addEventListener("submit", (event) => {
     event.preventDefault();
   
     let nameIngresado = document.getElementById("username");

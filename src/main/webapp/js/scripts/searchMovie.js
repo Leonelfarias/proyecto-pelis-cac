@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
     let peliBuscada = document.getElementById('searchInput');
+    if (!peliBuscada) return;
 
     peliBuscada.addEventListener('keypress', function(event) {
         if (event.key === 'Enter') {
